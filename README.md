@@ -1,6 +1,7 @@
 # Automatic-classification-of-colorectal-cancer-stage-from-clinical-records
 Daniel Ayala · Andrés Faúndez · Emilio Lagos · Sebastián Wulf
-CC6205 – Natural Language Processing, Universidad de Chile 
+CC6205 – Natural Language Processing
+Universidad de Chile 
 
 This repository contains the final project developed for the Natural Language Processing course (CC6205) at Universidad de Chile. 
 
