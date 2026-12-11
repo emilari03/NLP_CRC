@@ -1,4 +1,4 @@
-# Automatic-classification-of-colorectal-cancer-stage-from-clinical-records
+# Automatic classification of colorectal cancer stage from clinical records
 Daniel Ayala · Andrés Faúndez · Emilio Lagos · Sebastián Wulf
 
 This repository contains the final project developed for the Natural Language Processing course (CC6205) at Universidad de Chile. 
