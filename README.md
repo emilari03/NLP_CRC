@@ -1,0 +1,2 @@
+# Automatic-classification-of-colorectal-cancer-stage-from-clinical-records
+This repository contains the final project developed for the Natural Language Processing course (CC6205) at Universidad de Chile. The project explores four logistic regression approaches to automatically classify colorectal cancer stages (I–IV) from pathology reports, combining TF-IDF text representations with domain-specific TNM features.
