@@ -19,9 +19,8 @@ The model with the best macro-F1 on the dev set (Model 4) is evaluated once on t
 ## Repository structure
 
 ```
-.
-├── README.md
-└── NLP_CRC.ipynb      # Full pipeline: data download, models, evaluation, error analysis
+├── NLP_CRC.ipynb      # Full pipeline: data download, models, evaluation, error analysis
+└── README.md
 ```
 
 > The dataset is **not stored in the repository**. The notebook builds it automatically from public sources the first time it runs (Section 1).
