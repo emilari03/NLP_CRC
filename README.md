@@ -1,7 +1,7 @@
 # Automatic classification of colorectal cancer stage from clinical records
 Daniel Ayala · Andrés Faúndez · Emilio Lagos · Sebastián Wulf
 
-This repository contains the final project developed for the Natural Language Processing course (CC6205) at Universidad de Chile. 
+This repository contains our final project developed for the Natural Language Processing course (CC6205), Spring 2026, at Universidad de Chile. 
 
 The project explores four logistic regression approaches to automatically classify colorectal cancer stages (I–IV) from pathology reports, combining TF-IDF text representations with domain-specific TNM features.
 
@@ -101,8 +101,3 @@ Of the 12 test errors, 10 are off by one stage and 2 by two or more stages.
 - The test set is used only once, in Section 11, after model selection on development.
 - TNM extraction rules (Model 4) are hand-written and are not fitted on any data. A diagnostic of their coverage and agreement with the labels is computed on the CRC train set only (Section 9).
 - The data are public, de-identified TCGA reports, used for research purposes only.
-
-## Reference
-
-Course project for CC6205 – Natural Language Processing. 
-
